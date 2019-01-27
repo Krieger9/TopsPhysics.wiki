@@ -6,7 +6,10 @@
 
 4. Tops have **"Initial Torque"** setting to determine the initial force applied to their start spin.
 
-5.  Tops have **"Engine Torque"** setting to determine if and how much continual force is applied.
+5. Tops have **"Engine Torque"** setting to determine if and how much continual force is applied.
+
+6. Tops have **"Reverse Direction"** setting which will reverse the default direction for cooperative spin effecting items.
+
 
 
 
