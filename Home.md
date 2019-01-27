@@ -1,2 +1,3 @@
 Welcome to the TopsPhysics wiki!
-[Game Elements Hierarchy](./GameElementsHierarchy)
+</br>
+[Game Elements Hierarchy](./Game-Elements-Hierarchy)
